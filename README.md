@@ -10,5 +10,5 @@
  <img src="https://cdn.phototourl.com/anon/2026-11-28-612c011f-2113-417d-a78d-45d652253145.png" alt="Картинка" width="55%">
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elayushka&label=arrows&color=111C2A&style=flat" alt="views">
+  <img src="https://komarev.com/ghpvc/?username=elaushka&label=arrows&color=111C2A&style=flat" alt="views">
 </p>
