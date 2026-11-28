@@ -1,5 +1,4 @@
-<p align="center">  <p align="
-  
+<p align="center">
 ɞ  𝘩𝘪𝘪𝘪 𝘸𝘦𝘭𝘤𝘰𝘮𝘦, 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘌𝘭𝘢𝘺<img src="https://64.media.tumblr.com/d1cca92cee0727e2a3e6b1275e419dc5/2560c9d1d2d874bf-a0/s75x75_c1/2be0cac22a47c9ffa50ef1564438f6d2fa443153.gifv" alt="views">
 
 
