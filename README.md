@@ -8,4 +8,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=elaushka&label=arrows&color=111C2A&style=flat" alt="views">
 </p>
+<p align="center">
+ <img src="https://64.media.tumblr.com/4dd8244dee8f3a5708c6cb156317b766/db7ce6708c01e3ab-73/s75x75_c1/58e35ae3e46819280697c35bcfdb4885a407228e.gifv" alt="views">
 
