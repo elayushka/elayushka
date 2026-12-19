@@ -24,4 +24,4 @@ $\color{#253B5B}{\textsf{₍" >ヮ<"₎ .ᐟ}}$ $\color{#2D4C76}{\textsf{𝘤 + 
 
 <p align="center">
  <img src="https://i.imageupload.app/02dd1316849b63c83e83.png" alt="Картинка" width="50%">
-<p align="center">👅👅👅
+<p align="center">сиси 
