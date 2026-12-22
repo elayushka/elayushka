@@ -1,10 +1,14 @@
-<div align="right">
- <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F27_20261222171828.png" width="250"/div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=elaushka&label=wow&color=450E1F&labelColor=450E1F&style=flat" alt="arrows"/>
+</p> 
+<p align="left">
+ 
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ/ᐠ ◞ ᆺ ◟マㅤㅤㅤㅤ$\color{##66111F}{\text{𝙚𝙡𝙖𝙮}}$ㅤㅤㅤ $\color{#BFB96C}{\text{𝟣𝟨𝙮.𝙤}}$ ㅤㅤ$\color{#733D3B}{\text{𝙢𝙤𝙨𝙩 𝙤𝙛 𝙖𝙛𝙠 }}$ㅤㅤ$\color{#220B1F}{\text{𝙘 + 𝙝ㅤ}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ$\color{#44112D}{\text{𝙬𝟤𝙞}}$ㅤㅤㅤ$\color{##66111F}{\text{𝙄𝙛 𝙮𝙤𝙪 𝙬𝙖𝙣𝙩 𝙩𝙤 𝙨𝙞𝙩 𝙬𝙞𝙩𝙝 𝙢𝙚, 𝙜𝙤 𝙖𝙝𝙚𝙖𝙙}}$ㅤㅤㅤㅤㅤ
+<img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F27_20261222171828.png" width="300" align="left">ㅤㅤ
 
-<div align="center">
-    <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F30_20261222200822(1).png" width="400"
-</div>
 
- <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F29_20261222175218.webp" width="250" align="left">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F29_20261222175218.webp" width="250" align="left">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝙢𝙮 𝙛𝙖𝙫 𝙜𝙖𝙢𝙚𝙨 / 𝙫𝙞𝙨𝙪𝙖𝙡 𝙣𝙤𝙫𝙚𝙡𝙨
+ <details>
+    <summary>𝙘𝙡𝙞𝙘𝙠</summary>
+    𝙃𝙎𝙍, 𝙎𝙞𝙡𝙫𝙚𝙧 𝙋𝙖𝙡𝙖𝙘𝙚, 𝘼𝙧𝙠𝙣𝙞𝙜𝙝𝙩𝙨: 𝙀𝙣𝙙𝙛𝙞𝙚𝙡𝙙, 𝙙𝙚𝙖𝙙 𝙥𝙡𝙖𝙩𝙚, 𝙀𝙡𝙚𝙫𝙖𝙩𝙤𝙧 𝙃𝙞𝙩𝙘𝙝, 𝙛𝙣𝙖𝙛, 𝙩𝙤 𝙚𝙖𝙩 𝙖 𝙜𝙤𝙙, 𝟣𝟦 𝙙𝙖𝙮𝙨 𝙬𝙞𝙩𝙝 𝙮𝙤𝙪, 𝙬𝙝𝟦𝙩 𝟣 𝙬𝙤𝙪𝙡𝙙𝙣'𝙩 𝙙𝟢, 𝙉𝙤, 𝙄’𝙢 𝙣𝙤𝙩 𝙖 𝙃𝙪𝙢𝙖𝙣, 𝙏𝙝𝙚 𝙆𝙞𝙙 𝙖𝙩 𝙩𝙝𝙚 𝘽𝙖𝙘𝙠
+</details>
