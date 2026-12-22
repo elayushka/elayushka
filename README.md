@@ -5,7 +5,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\textcolor{#66111F}{\text{𝙚𝙡𝙖𝙮}}$ㅤㅤㅤ
 $\textcolor{#BFB96C}{\text{𝟣𝟨𝙮.𝙤}}$ ㅤㅤㅤ
 $\textcolor{#733D3B}{\text{𝙢𝙤𝙨𝙩 𝙤𝙛 𝙖𝙛𝙠}}$ ㅤㅤㅤㅤ
-$\textcolor{#4A2433}{\text{𝙘+𝙝}}$ㅤㅤㅤㅤㅤㅤ
+$\textcolor{#4A2433}{\text{𝙘+𝙝}}$ㅤㅤㅤㅤ
 $\textcolor{#44112D}{\text{𝙬𝟤𝙞}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#66111F}{\text{𝙄𝙛 𝙮𝙤𝙪 𝙬𝙖𝙣𝙩 𝙩𝙤 𝙨𝙞𝙩 𝙬𝙞𝙩𝙝 𝙢𝙚, 𝙜𝙤 𝙖𝙝𝙚𝙖𝙙}}$
   $\textcolor{#3D0D1F}{\text{(˵◝⩊◜˵マ}}$
