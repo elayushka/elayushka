@@ -2,8 +2,8 @@
   <img src="https://komarev.com/ghpvc/?username=elaushka&label=wow&color=450E1F&labelColor=450E1F&style=flat" alt="arrows"/>
 </p> 
 <p align="left">
-ㅤㅤㅤㅤㅤㅤ<img src="https://64.media.tumblr.com/9bb555d07b86d968e192a814685ab8fe/6d4c96ef867e0530-3c/s100x200/18453bc3c4b245aee4c464ed28c901457c969cec.gifv">ㅤㅤㅤㅤㅤㅤ $\textcolor{#66111F}{\text{𝙚𝙡𝙖𝙮}}$ㅤ
-$\textcolor{#BFB96C}{\text{𝟣𝟨𝙮.𝙤}}$ ㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤ<img src="https://64.media.tumblr.com/9bb555d07b86d968e192a814685ab8fe/6d4c96ef867e0530-3c/s100x200/18453bc3c4b245aee4c464ed28c901457c969cec.gifv">ㅤㅤㅤㅤㅤㅤㅤ $\textcolor{#66111F}{\text{𝙚𝙡𝙖𝙮}}$ㅤ
+$\textcolor{#BFB96C}{\text{𝟣𝟨𝙮.𝙤}}$ ㅤㅤ
 $\textcolor{#733D3B}{\text{𝙢𝙤𝙨𝙩 𝙤𝙛 𝙖𝙛𝙠}}$ ㅤㅤ
 $\textcolor{#4A2433}{\text{𝙘+𝙝}}$ㅤㅤ
 $\textcolor{#44112D}{\text{𝙬𝟤𝙞}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
