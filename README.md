@@ -2,8 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=elaushka&label=wow&color=450E1F&labelColor=450E1F&style=flat" alt="arrows"/>
 </p> 
 <p align="left">
- ㅤㅤㅤㅤㅤㅤㅤ$\color{#66111F}{\text{𝙚𝙡𝙖𝙮}}$ㅤㅤㅤ $\color{#BFB96C}{\text{𝟣𝟨𝙮.𝙤}}$ ㅤㅤ$\color{#733D3B}{\text{𝙢𝙤𝙨𝙩 𝙤𝙛 𝙖𝙛𝙠}}$ㅤㅤ$\color{#220B1F}{\text{𝙘 + 𝙝}}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ$\color{#44112D}{\text{𝙬𝟤𝙞}}$ㅤㅤㅤ$\color{#66111F}{\text{𝙄𝙛 𝙮𝙤𝙪 𝙬𝙖𝙣𝙩 𝙩𝙤 𝙨𝙞𝙩 𝙬𝙞𝙩𝙝 𝙢𝙚, 𝙜𝙤 𝙖𝙝𝙚𝙖𝙙}}$ㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤ
 <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F27_20261222171828.png" width="300" align="left">ㅤㅤ
 
 
