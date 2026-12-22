@@ -12,7 +12,7 @@ $\textcolor{#66111F}{\text{𝙄𝙛 𝙮𝙤𝙪 𝙬𝙖𝙣𝙩 𝙩𝙤 𝙨�
 <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F27_20261222171828.png" width="300" align="left">ㅤㅤ
 
 
- <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F29_20261222175218.webp" width="250" align="left">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\textcolor{#66111F}{\text{𝙢𝙮 𝙛𝙖𝙫 𝙜𝙖𝙢𝙚𝙨}}$ $\textcolor{#BFB96C}{\text{/}}$ $\textcolor{#733D3B}{\text{𝙫𝙞𝙨𝙪𝙖𝙡 𝙣𝙤𝙫𝙚𝙡𝙨}}$ㅤㅤ<img src="https://64.media.tumblr.com/bdb71555faf86fbb1922a6c2f9949b1d/2e8c9b62a9f0c3d6-08/s250x400/1044d73c8b93644707cb5632facdf593332f8935.pnj">
+ <img src="https://file.garden/aypz8TjJZjPqRz7E/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F29_20261222175218.webp" width="250" align="left">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://64.media.tumblr.com/bdb71555faf86fbb1922a6c2f9949b1d/2e8c9b62a9f0c3d6-08/s250x400/1044d73c8b93644707cb5632facdf593332f8935.pnj">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\textcolor{#66111F}{\text{𝙢𝙮 𝙛𝙖𝙫 𝙜𝙖𝙢𝙚𝙨}}$ $\textcolor{#BFB96C}{\text{/}}$ $\textcolor{#733D3B}{\text{𝙫𝙞𝙨𝙪𝙖𝙡 𝙣𝙤𝙫𝙚𝙡𝙨}}$
  <details>
     <summary>$\textcolor{#B3A281}{\text{𝙘𝙡𝙞𝙘𝙠}}$</summary>
     $\textcolor{#4A2433}{\text{𝙃𝙎𝙍, 𝙎𝙞𝙡𝙫𝙚𝙧 𝙋𝙖𝙡𝙖𝙘𝙚, 𝘼𝙧𝙠𝙣𝙞𝙜𝙝𝙩𝙨: 𝙀𝙣𝙙𝙛𝙞𝙚𝙡𝙙,}}$ $\textcolor{#66111F}{\text{𝙙𝙚𝙖𝙙 𝙥𝙡𝙖𝙩𝙚, 𝙀𝙡𝙚𝙫𝙖𝙩𝙤𝙧 𝙃𝙞𝙩𝙘𝙝, 𝙛𝙣𝙖𝙛,}}$ $\textcolor{#83141F}{\text{𝙩𝙤 𝙚𝙖𝙩 𝙖 𝙜𝙤𝙙, 𝟣𝟦 𝙙𝙖𝙮𝙨 𝙬𝙞𝙩𝙝 𝙮𝙤𝙪, 𝙬𝙝𝟦𝙩 𝟣 𝙬𝙤𝙪𝙡𝙙𝙣'𝙩 𝙙𝟢,}}$ $\textcolor{#BFB96C}{\text{𝙉𝙤, 𝙄’𝙢 𝙣𝙤𝙩 𝙖 𝙃𝙪𝙢𝙖𝙣, 𝙏𝙝𝙚 𝙆𝙞𝙙 𝙖𝙩 𝙩𝙝𝙚 𝘽𝙖𝙘𝙠}}$
